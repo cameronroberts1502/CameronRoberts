@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Cameron Roberts — Portfolio</title>
+<title>Cameron Roberts · Portfolio</title>
 <meta name="description" content="Cameron Roberts. Electrical and computer engineer in Brisbane. Hardware end to end: schematic, PCB, firmware, and the software that makes it usable." />
 <meta name="theme-color" content="#0b0b0b" />
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Cameron Roberts — Portfolio" />
+<meta property="og:title" content="Cameron Roberts · Portfolio" />
 <meta property="og:description" content="Electrical and computer engineer. Hardware end to end." />
 <meta property="og:image" content="https://cameronroberts.me/Photos/card.png" />
 <meta property="og:url" content="https://cameronroberts.me" />
@@ -87,7 +87,7 @@
     <div class="wrap">
       <header class="sec__head" data-reveal>
         <h2 class="sec__title glitch" id="work-title" data-text="[ The Builds">[ The Builds</h2>
-        <p class="sec__sub">Four projects. Open one to read the detail.</p>
+        <p class="sec__sub">Six projects. Open one to read the detail.</p>
       </header>
       <div class="worklist" data-reveal>
         <div class="wrows">
@@ -95,6 +95,16 @@
             <span class="wtitle glitch" data-text="Mission Control">Mission Control</span>
             <span class="wthumb"><img src="assets/img/MISSIONCONTROL.png" alt="" loading="lazy" /></span>
             <span class="wblurb">A desk console for launches, scores &amp; the grid. <em>Solo</em></span>
+          </button>
+          <button class="wrow" type="button" data-dialog="dlg-ult" aria-haspopup="dialog">
+            <span class="wtitle glitch" data-text="ULT Player">ULT Player</span>
+            <span class="wthumb"><img src="assets/img/ult-hero.jpg" alt="" loading="lazy" /></span>
+            <span class="wblurb">A pocket hi-fi player, designed board up but not built yet. <em>Solo</em></span>
+          </button>
+          <button class="wrow" type="button" data-dialog="dlg-discrete" aria-haspopup="dialog">
+            <span class="wtitle glitch" data-text="Discrete Player">Discrete Player</span>
+            <span class="wthumb"><img src="assets/img/discrete-hero.jpg" alt="" loading="lazy" /></span>
+            <span class="wblurb">A music player with no chip and no code, just logic and resistors. Not built yet. <em>Solo</em></span>
           </button>
           <button class="wrow" type="button" data-dialog="dlg-astra" aria-haspopup="dialog">
             <span class="wtitle glitch" data-text="A.S.T.R.A.">A.S.T.R.A.</span>
@@ -166,7 +176,7 @@
           <div class="manifest__row"><span class="k">Role</span><span class="d" aria-hidden="true"></span><span class="v">R&amp;D Intern</span></div>
           <div class="manifest__row"><span class="k">Team</span><span class="d" aria-hidden="true"></span><span class="v">Dick Johnson Racing</span></div>
           <div class="manifest__row"><span class="k">Dept</span><span class="d" aria-hidden="true"></span><span class="v">Research &amp; Development</span></div>
-          <div class="manifest__row"><span class="k">Dates</span><span class="d" aria-hidden="true"></span><span class="v">Jul 2026 — Present</span></div>
+          <div class="manifest__row"><span class="k">Dates</span><span class="d" aria-hidden="true"></span><span class="v">Since Jul 2026</span></div>
         </div>
       </div>
     </div>
@@ -244,6 +254,74 @@
     <div class="dlg__gallery"><img src="assets/img/MISSIONCONTROL.png" alt="Mission Control PCB layout: a board around a Seeed XIAO ESP32-C3 with an OLED footprint and four buttons marked with rocket, basketball, hockey and chequered-flag icons." loading="lazy" /></div>
   </div>
 </dialog>
+<dialog id="dlg-ult" aria-labelledby="dlg-ult-t">
+  <div class="dlg__head">
+    <div><h2 class="dlg__title" id="dlg-ult-t">ULT Player</h2><p class="dlg__sub">A pocket hi-fi player built board up · Solo · Not built yet</p></div>
+    <button class="dlg__close" type="button" data-close aria-label="Close"><span aria-hidden="true">✕</span></button>
+  </div>
+  <div class="dlg__body">
+    <h3>Overview</h3>
+    <p>A pocket hi-fi music player I designed end to end: circuit, six-layer board, aluminium body and the interface. It takes the one-thumb feel of an old click-wheel player and pairs it with a 2.41 inch AMOLED, a dedicated DAC and headphone amp, and a small Linux-class processor. A spinning ring and one centre button run everything.</p>
+    <p>The processor, storage, wireless and audio all sit on the one board, no plug-in modules. The analogue section gets its own low-noise supplies and spacing from the digital copper, and two full ground planes run through the stack.</p>
+    <h3>Specifications</h3>
+    <dl class="dlg__spec">
+      <div><dt>Processor</dt><dd>Allwinner T113-S4</dd></div><div><dt>Storage</dt><dd>64 GB eMMC</dd></div>
+      <div><dt>Display</dt><dd>2.41" AMOLED</dd></div><div><dt>Audio</dt><dd>AK4493S · TPA6120A2</dd></div>
+      <div><dt>Controls</dt><dd>Click ring + button</dd></div><div><dt>Board</dt><dd>6 layers · 323 parts</dd></div>
+    </dl>
+    <h3>Highlights</h3>
+    <ul class="dlg__points">
+      <li>Chip-down design with the processor, storage, wireless and audio on one board.</li>
+      <li>Low-noise analogue supplies and a dedicated headphone return pour.</li>
+      <li>Interface built around album art, where the cover sets the screen colour.</li>
+      <li>Parametric aluminium body with a plastic corner so the radio can get out.</li>
+    </ul>
+    <h3>Status</h3>
+    <p>Circuit and board are done, fully routed and passing design-rule checks, with manufacturing files ready. Not built or tested yet, so the images here are renders made from the design files.</p>
+    <h3>Gallery</h3>
+    <div class="dlg__gallery">
+      <img src="assets/img/ult-hero.jpg" alt="Render of the ULT Player, a slim metal music player with a round click ring and a centre button below an AMOLED screen." loading="lazy" />
+      <img src="assets/img/ult-board.jpg" alt="Render of the six-layer ULT Player circuit board with its processor, DAC and wireless parts placed." loading="lazy" />
+      <img src="assets/img/ult-exploded.jpg" alt="Exploded view of the ULT Player showing the aluminium body, board and screen stacked apart." loading="lazy" />
+      <img src="assets/img/ult-ui.jpg" alt="The Now Playing screen of the ULT Player interface, coloured from the album cover." loading="lazy" />
+    </div>
+  </div>
+</dialog>
+
+<dialog id="dlg-discrete" aria-labelledby="dlg-discrete-t">
+  <div class="dlg__head">
+    <div><h2 class="dlg__title" id="dlg-discrete-t">Discrete Player</h2><p class="dlg__sub">A music player with no chip and no code · Solo · Not built yet</p></div>
+    <button class="dlg__close" type="button" data-close aria-label="Close"><span aria-hidden="true">✕</span></button>
+  </div>
+  <div class="dlg__body">
+    <h3>Overview</h3>
+    <p>A portable music player with no microcontroller, no firmware and no DAC chip. Music lives on a small magnetic cartridge. Fifteen logic chips read it out of flash one bit at a time, and 98 precision resistors turn those bits into sound. Every step from memory to headphones is out in the open, so the case has a clear lid.</p>
+    <p>An 11.2896 MHz clock is divided down to the exact CD sample rate. Counters and shift registers stream the data out and step through memory, with no code running anywhere. Each channel has its own R-2R resistor ladder that turns a 16-bit number straight into a voltage, 44,100 times a second.</p>
+    <h3>Specifications</h3>
+    <dl class="dlg__spec">
+      <div><dt>Audio</dt><dd>16-bit / 44.1 kHz</dd></div><div><dt>Cartridge</dt><dd>~25 min / 256 MB</dd></div>
+      <div><dt>Boards</dt><dd>Player · cart · dock</dd></div><div><dt>Parts</dt><dd>266, mostly through-hole</dd></div>
+      <div><dt>Power</dt><dd>Li-ion · USB-C</dd></div><div><dt>Tools</dt><dd>KiCad · ngspice</dd></div>
+    </dl>
+    <h3>Highlights</h3>
+    <ul class="dlg__points">
+      <li>A full DAC and player built from logic chips and resistors, no processor.</li>
+      <li>100 kΩ ladder to beat the logic output resistance, settling in 3 µs of the 22.7 µs per sample.</li>
+      <li>Soft start and a one-second ramp that cut the worst start step to 6.5 mV in simulation.</li>
+      <li>Treble correction baked into the cartridge writer, flat to within 0.12 dB across the band.</li>
+    </ul>
+    <h3>Status</h3>
+    <p>Design complete and simulated, with all three boards passing KiCad's checks at zero errors. Not built or tested yet, so the figures come from ngspice and datasheets and the images are renders.</p>
+    <h3>Gallery</h3>
+    <div class="dlg__gallery">
+      <img src="assets/img/discrete-hero.jpg" alt="Render of the Discrete Player board under a clear lid with a cartridge docked at the back." loading="lazy" />
+      <img src="assets/img/discrete-ladder.jpg" alt="Close render of the R-2R resistor ladder, rows of matched precision resistors on the board." loading="lazy" />
+      <img src="assets/img/discrete-case.jpg" alt="The Discrete Player in its case with the clear acrylic lid showing the board inside." loading="lazy" />
+      <img src="assets/img/discrete-cartridge.jpg" alt="Front and back of the magnetic music cartridge that holds the flash memory." loading="lazy" />
+    </div>
+  </div>
+</dialog>
+
 <dialog id="dlg-astra" aria-labelledby="dlg-astra-t">
   <div class="dlg__head">
     <div><h2 class="dlg__title" id="dlg-astra-t">A.S.T.R.A.</h2><p class="dlg__sub">Autonomous tracking, rendezvous &amp; alignment · Team of 2</p></div>

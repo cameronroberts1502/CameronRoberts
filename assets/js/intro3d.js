@@ -1,5 +1,5 @@
 /* =============================================================
-   Cameron Roberts — 3D wireframe cinematic intro (first load only)
+   Cameron Roberts - 3D wireframe cinematic intro (first load only)
    - Gated by window.PLAY_INTRO (set by the inline head script):
      skipped on prefers-reduced-motion, mobile, repeat session visits,
      and when WebGL is unavailable. Nothing below loads when skipped.

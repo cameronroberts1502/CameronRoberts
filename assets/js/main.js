@@ -1,5 +1,5 @@
 /* =============================================================
-   Cameron Roberts — interaction layer (no animation library)
+   Cameron Roberts - interaction layer (no animation library)
    - Glitch/scanline loader (CSS-driven), dismissed on a finite timer
    - IntersectionObserver scroll reveals
    - Project detail via native <dialog> (focus mgmt + scroll lock)
